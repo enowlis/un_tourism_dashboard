@@ -1,32 +1,21 @@
-# data_viz_interactive
-Work done for Data Visualization for Public Policy course part 2
+# UN Tourism Statistics: Interactive Exploration
 
-## Notes on Missing Data
-Missing data causes the chloropleth map in this project to be incomplete for many years. Below I include an explanation of what is missing and why:
-1. The map includes countries or territories that are not included in the UN Tourism data. The following 25 countries or territories have no data in the UN Tourism database, and are therefore always recorded as missing:
-Antarctica
-Ashmore and Cartier Is.
-Br. Indian Ocean Ter.
-Faeroe Is.
-Falkland Is.
-Fr. S. Antarctic Lands
-Greenland
-Guernsey
-Heard I. and McDonald Is.
-Isle of Man
-Jersey
-Kosovo
-Norfolk Island
-North Korea
-Pitcairn Is.
-S. Geo. and the Is.
-Saint Helena
-Siachen Glacier
-Somalia
-Somaliland
-St. Barthélemy
-St. Pierre and Miquelon
-St-Martin
-Vatican
-W. Sahara
-2. 
+Eliana Nowlis
+
+## Description
+
+This project seeks to make the UN tourism dataset easier and more fun to explore. The raw data is stored in individual excel files and it is difficult to envision trends or comparisons without significant data processing and analysis. This dashboard allows the user to forego those steps. Through a choropleth map, bar chart aggregated by region, and line chart for a selected country over time, all of which change in response to a user's selected indicator and time period, the user can easily gain an understanding of what information is available in the data, how countries compare to each other, and what has changed over time.
+
+![](milestones/dashboard.png)
+
+## Data Sources
+### UN Tourism Statistics
+URL: https://www.untourism.int/tourism-statistics/tourism-statistics-database
+
+Size: 197,778 rows, 14 columns
+
+UN Tourism contains tourism statistics from countries and territories around the
+world, from 1995 to 2024. The data was originally stored in separate excel files,
+but I stacked them into one master dataset. The stacked data contains 151 different
+indicators including things like total employment in tourism industries, number
+of domestic trips, and average length of stay.
